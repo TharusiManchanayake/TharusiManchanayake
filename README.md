@@ -115,8 +115,8 @@ Civic issue reporting and city management platform connecting citizens with muni
 
 <div align="center">
 
-<img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
-<img height="180" src="./profile/top-langs.svg" alt="Most used languages"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=TharusiManchanayake&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats"/>
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=TharusiManchanayake&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" alt="Most used languages"/>
 
 <br/><br/>
 
