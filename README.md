@@ -111,9 +111,14 @@ Civic issue reporting and city management platform connecting citizens with muni
 
 ---
 
-## 📊 GitHub Streak
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="180" src="./profile/top-langs.svg" alt="Most used languages"/>
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=TharusiManchanayake&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
